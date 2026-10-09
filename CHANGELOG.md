@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-10-09 — Tip jar retired
+
+- The app's tip jar is gone (themes, cup skins and reaction packs are how players support the game now), so every "plus a tip jar" line is out: the home spec card, both copies of the home "Is it free?" FAQ (visible + JSON-LD), both copies of the support "Is anything paid?" FAQ, and `llms.txt`.
+- Privacy policy: tips dropped from the purchases list; effective date moved to 2026-10-09 with a one-line note in "Changes to this policy" (no change to what the app handles, so not a material change).
+- `sitemap.xml` `lastmod` bumped for the three changed pages.
+
 ## 2026-09-08 — Revamp
 
 - Landing page rebuilt in the app's Dawn palette, modelled on the Red 10 site: hero with a framed bid-composer capture, official App Store badge, rising-bid ladder, mechanics tiles with CSS-drawn dice, an in-person dark band, a swipeable screens rail, a getting-started journey, FAQ, closing CTA.

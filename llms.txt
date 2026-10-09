@@ -13,7 +13,7 @@
 
 - Name: Liar's Dice (App Store listing: "Liar's Dice: Play with Friends"). Also known as Dudo or Cachito.
 - Platform: iPhone and iPad, iOS 26+. Not available on Android, Mac, or Apple Watch.
-- Price: free. Optional cosmetic themes, cup skins, and reaction packs, plus a tip jar. No ads, no analytics SDKs, no tracking.
+- Price: free. Optional cosmetic themes, cup skins, and reaction packs. No ads, no analytics SDKs, no tracking.
 - Developer: Cody Ni, independent developer.
 - Modes: Play vs AI (2–6 seats, five AI characters, three difficulties: relaxed, balanced, ruthless); Play in Person (one phone passed around with hold-to-peek, or everyone on their own phone as a private cup with shake to roll); private online rooms (4-letter code, up to 6 players, synced through iCloud, works across networks).
 - Rules: classic Liar's Dice. Five dice each under a cup; bid on how many dice of one face exist across the whole table; 1s are wild until someone bids 1s directly; each bid must be more dice, or the same count of a higher face; instead of raising you call liar; the loser of the reveal loses a die; the last player with dice wins. Optional house rules: wild 1s off, calza (exact call wins a die back), palifico.
