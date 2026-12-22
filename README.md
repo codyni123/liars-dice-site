@@ -43,12 +43,28 @@ Every page carries the GA4 tag for the "Liar's Dice site" property (`G-HQY2RR5TW
 - **Screenshots** come from `marketing/screenshots/public/screenshots/apple/iphone/en/` in the app repo (1206×2622 captures with the 9:41 status bar), downscaled with Pillow to 750px JPEG. `duo-table.jpg` comes from `marketing/app-store-editor/public/screenshots/apple/duo-inner/landscape/en/`, at 1500px. The CSS draws the Dynamic Island, except on `roll.jpg`, whose capture already has one.
 - **Motion** is limited to reveal-on-scroll, a slow drift on the hero pieces, and the cup lift in the reveal tile; all of it is disabled under `prefers-reduced-motion`.
 
+## Copy
+
+- **Check every claim against the app's code**, not against older copy or the App Store listing, and describe only what the released version does. The 2026-12-22 review found four wrong claims that had been carried forward: Dynamic Type support, the language count, the tutorial's length and what Ruthless opponents remember.
+- **Voice:** plain, dry and specific, spoken across the table. Say what the player sees or does. Avoid lines any other game could use, generic section labels, and em dashes in headings and short copy.
+- **Section labels** (`.eyebrow`) sit above the hero and above feature sections named after the feature ("In person", "iPhone Duo"). Other headings stand alone.
+- **Worked examples must have correct odds.** A die matches a bid with probability 1/3 while 1s are wild (1/6 for a bid on 1s, or with wild 1s off).
+- **FAQ answers exist twice:** in the page and in its JSON-LD. Change both.
+
+## Publishing checklist
+
+1. Preview locally at phone and desktop widths.
+2. Bump `lastmod` in `sitemap.xml` for each changed page, and add a `CHANGELOG.md` entry.
+3. If `privacy/` changed at all, move its effective date and add a line to section 12.
+4. Commit, push `main`, and check the live page.
+5. Run the IndexNow command below.
+
 ## SEO and AI discoverability
 
 What's in place:
 
 - Keyword-bearing `<title>`, meta description, and a real `<h1>` ("Liar's Dice: a bluffing dice game for iPhone & iPad") on the landing page; the big statement below it is a styled paragraph.
-- JSON-LD on every page: `Organization` + `WebSite` + `VideoGame`/`MobileApplication` + `FAQPage` on the home page, `Article` on the rules page, `BreadcrumbList` on the inner pages. The FAQ markup mirrors the visible FAQ word for word.
+- JSON-LD on every page: `Organization` + `WebSite` + `VideoGame`/`MobileApplication` + `FAQPage` on the home page, `Article` on the rules page, `BreadcrumbList` on the inner pages. The FAQ markup mirrors the visible FAQ, minus links and examples.
 - `canonical`, Open Graph and Twitter cards, `og.jpg`, `sitemap.xml` with `lastmod`, `robots.txt`, and `llms.txt` (a plain-Markdown summary for AI crawlers and answer engines).
 - Plain, crawlable HTML — nothing is rendered by JavaScript, so Googlebot, Bingbot, GPTBot, ClaudeBot and friends see the whole page.
 
@@ -73,7 +89,7 @@ One caveat: crawlers read `robots.txt` and `llms.txt` only at the origin root (`
 python3 -m http.server 8765
 ```
 
-Then open http://localhost:8765/.
+Then open http://localhost:8765/. If the page is not this site, another project is using the port; pick a different one.
 
 ## App repo
 
