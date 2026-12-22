@@ -40,7 +40,7 @@ Every page carries the GA4 tag for the "Liar's Dice site" property (`G-HQY2RR5TW
 - **The email address is never visible text.** Contact buttons are `mailto:` links only.
 - **Light mode only, on purpose.** The app launches in the Dawn light palette regardless of system appearance, and the site matches it.
 - **Dice are drawn in CSS** (`.die[data-v="1…6"]` with one `<i>` per pip); a 1 renders its pip in the accent because ones are wild. Never use the dice emoji.
-- **Screenshots** come from `marketing/screenshots/public/screenshots/apple/iphone/en/` in the app repo (1206×2622 captures with the 9:41 status bar), downscaled with Pillow to 750px JPEG.
+- **Screenshots** come from `marketing/screenshots/public/screenshots/apple/iphone/en/` in the app repo (1206×2622 captures with the 9:41 status bar), downscaled with Pillow to 750px JPEG. `duo-table.jpg` comes from `marketing/app-store-editor/public/screenshots/apple/duo-inner/landscape/en/`, at 1500px. The CSS draws the Dynamic Island, except on `roll.jpg`, whose capture already has one.
 - **Motion** is limited to reveal-on-scroll, a slow drift on the hero pieces, and the cup lift in the reveal tile; all of it is disabled under `prefers-reduced-motion`.
 
 ## SEO and AI discoverability

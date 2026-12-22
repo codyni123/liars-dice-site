@@ -168,6 +168,8 @@ img { max-width: 100%; }
 
 /* The cup — the app icon's own artwork, referenced from an inline symbol. */
 .cup { display: block; width: var(--w, 72px); height: auto; overflow: visible; }
+/* A <symbol> clips to its own box by default, which sliced the cup's right side flat. */
+symbol#cup { overflow: visible; }
 
 /* --------------------------------------------------------------------------
    Nav
@@ -201,9 +203,15 @@ img { max-width: 100%; }
 }
 .nav .links a.get:hover { filter: brightness(1.05); transform: translateY(-1px); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 8px 20px rgba(200, 116, 86, 0.36); background: linear-gradient(180deg, var(--accent), var(--accent-deep)); }
 @media (max-width: 620px) {
-  .nav .links a:not(.get) { display: none; }
-  .nav .shell { height: 58px; }
+  /* Room for one text link beside the button: the rules. The rest is in the footer. */
+  .nav .links a:not(.get):not([href$="how-to-play/"]) { display: none; }
+  .nav .links a { padding: 9px 8px; font-size: 14.5px; white-space: nowrap; }
+  .nav .links a.get { padding: 9px 13px; margin-left: 2px; }
+  .nav .shell { height: 58px; gap: 0; }
+  .nav .brand { gap: 8px; margin-right: 0; }
+  .nav .brand b { font-size: 16px; white-space: nowrap; }
 }
+@media (max-width: 350px) { .nav .links a:not(.get) { display: none !important; } }
 
 /* --------------------------------------------------------------------------
    App Store badge — Apple's official artwork, self-hosted and unmodified.
@@ -215,7 +223,7 @@ img { max-width: 100%; }
 .appstore:active { transform: translateY(0); }
 @media (max-width: 620px) { .appstore img { height: 50px; } }
 
-.under-badge { margin: 16px 0 0; font-size: 14px; color: var(--ink-3); letter-spacing: 0.01em; }
+.under-badge { margin: 16px 0 0; font-size: 14px; color: var(--ink-2); letter-spacing: 0.01em; }
 
 /* --------------------------------------------------------------------------
    Hero — statement left, the framed bid composer right.
@@ -298,7 +306,7 @@ img { max-width: 100%; }
     0 18px 40px rgba(var(--shadow-ink), 0.30);
 }
 .hero-stage .fd-four { --w: clamp(50px, 5.8vw, 64px); --rot: 9deg; bottom: 44px; right: -26px; transform: rotate(var(--rot)); }
-.hero-stage .fs-liar { --rot: 7deg; right: -18px; top: 104px; transform: rotate(var(--rot)); font-size: 15px; padding: 9px 15px; box-shadow: 0 10px 24px rgba(var(--shadow-ink), 0.14); }
+.hero-stage .fs-liar { --rot: 7deg; right: -18px; top: 37%; transform: rotate(var(--rot)); background: rgba(250, 232, 225, 0.94); font-size: 15px; padding: 9px 15px; box-shadow: 0 10px 24px rgba(var(--shadow-ink), 0.14); }
 
 @media (max-width: 860px) {
   .hero .shell { grid-template-columns: 1fr; }
@@ -339,7 +347,7 @@ img { max-width: 100%; }
 .ladder-rail .bid .die { --w: 30px; }
 .ladder-rail .stamp.liar { font-size: 16px; padding: 12px 18px; box-shadow: 0 10px 24px rgba(177, 74, 58, 0.14); }
 @media (min-width: 1000px) { .ladder-rail { justify-content: center; } }
-.ladder-caption { text-align: center; margin: 14px var(--pad) 0; font-size: 14.5px; color: var(--ink-3); }
+.ladder-caption { text-align: center; margin: 14px var(--pad) 0; font-size: 14.5px; color: var(--ink-2); }
 .ladder-caption b { color: var(--ink-2); font-weight: 600; }
 
 /* --------------------------------------------------------------------------
@@ -350,7 +358,7 @@ section.block { padding: clamp(72px, 10vw, 128px) 0 0; }
   margin: 0 0 14px;
   font-size: 12.5px; font-weight: 700;
   letter-spacing: 0.18em; text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-deep);
 }
 .headline {
   margin: 0 0 18px;
@@ -358,6 +366,7 @@ section.block { padding: clamp(72px, 10vw, 128px) 0 0; }
   font-size: clamp(30px, 4.6vw, 50px);
   line-height: 1.04; font-weight: 700; letter-spacing: -0.03em;
   max-width: 640px;
+  text-wrap: balance;
 }
 .subhead { margin: 0 0 44px; max-width: 580px; color: var(--ink-2); font-size: 17px; line-height: 1.6; }
 
@@ -396,10 +405,10 @@ section.block { padding: clamp(72px, 10vw, 128px) 0 0; }
 .mech-tile p b { color: var(--ink); font-weight: 600; }
 
 /* Scene: three cups and one claim about all of them. */
-.scene-table { gap: 14px; }
+.scene-table { gap: 14px; align-items: flex-end; }
 .scene-table .cup { --w: 58px; }
 .scene-table .cup.mid { --w: 66px; margin-bottom: 6px; }
-.scene-table .bid { position: absolute; top: 2px; right: 6%; transform: rotate(4deg); }
+.scene-table .bid { position: absolute; top: -8px; right: 6%; transform: rotate(4deg); }
 
 /* Scene: raise or call — a bid, its raise, and the word that ends it. */
 .scene-raise .arrow { color: var(--ink-3); font-size: 22px; line-height: 1; }
@@ -447,6 +456,8 @@ html.js .mech-tile:not(.in) .lift-cup { transform: translateY(4px) rotate(0deg);
   box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.14), inset 0 -1px 1px rgba(0, 0, 0, 0.7), 0 2px 6px rgba(0, 0, 0, 0.5), 0 42px 90px rgba(0, 0, 0, 0.62);
   transition: transform 0.5s var(--ease);
 }
+/* This capture already has the Dynamic Island in it. */
+.arena .device::after { display: none; }
 .arena .device img { background: var(--dark-bg-2); }
 @keyframes shake {
   0%, 100% { transform: rotate(-2deg); }
@@ -483,6 +494,14 @@ html.js .mech-tile:not(.in) .lift-cup { transform: translateY(4px) rotate(0deg);
 .screen figcaption { margin-top: 16px; text-align: center; font-size: 14.5px; color: var(--ink-2); }
 .screen figcaption b { display: block; color: var(--ink); font-weight: 600; font-size: 15px; margin-bottom: 2px; }
 
+/* iPhone Duo — the open display, flat on the page: no island, wider than tall. */
+.duo { display: grid; grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.duo .subhead { margin-bottom: 0; }
+.device.flat { border-radius: clamp(20px, 2.8vw, 34px); }
+.device.flat::after { display: none; }
+.device.flat img { border-radius: clamp(13px, 2vw, 25px); }
+@media (max-width: 860px) { .duo { grid-template-columns: 1fr; } }
+
 /* --------------------------------------------------------------------------
    Journey — numbered editorial rows.
    -------------------------------------------------------------------------- */
@@ -495,6 +514,7 @@ ol.journey { max-width: 720px; margin: 0; padding: 0; }
   color: var(--ink-3); line-height: 1.15;
 }
 .j-body h3 { margin: 0 0 6px; font-family: var(--font-display); font-size: 19px; font-weight: 700; letter-spacing: -0.02em; }
+.j-body p b { color: var(--ink); font-weight: 600; }
 .j-body p { margin: 0; font-size: 15.5px; line-height: 1.6; color: var(--ink-2); }
 .j-body .pill-row { margin-top: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
 .tag {
@@ -554,9 +574,10 @@ footer .shell { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; 
 footer nav { display: flex; gap: 4px; flex-wrap: wrap; }
 footer a { color: var(--ink-2); text-decoration: none; font-size: 14.5px; padding: 11px 10px; border-radius: 8px; display: inline-block; }
 footer a:hover { color: var(--ink); background: rgba(var(--shadow-ink), 0.05); }
-footer .copy { margin-left: auto; color: var(--ink-3); font-size: 13.5px; }
+footer .copy { margin-left: auto; color: var(--ink-2); font-size: 13.5px; }
 @media (max-width: 620px) {
   footer .shell { flex-direction: column; align-items: center; gap: 10px; }
+  footer nav { justify-content: center; }
   footer .copy { margin-left: 0; }
 }
 
@@ -571,7 +592,7 @@ footer .copy { margin-left: auto; color: var(--ink-3); font-size: 13.5px; }
   line-height: 1.02; font-weight: 700; letter-spacing: -0.035em;
 }
 .page-head .intro { margin: 0; color: var(--ink-2); font-size: 18px; max-width: 560px; }
-.stamp-date { margin: 12px 0 0; font-size: 14px; color: var(--ink-3); }
+.stamp-date { margin: 12px 0 0; font-size: 14px; color: var(--ink-2); }
 
 main.prose { padding-bottom: 40px; }
 .prose h2 {
@@ -612,7 +633,7 @@ main.prose { padding-bottom: 40px; }
 
 /* Rules: an example round, as bid chips. */
 .example { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 4px 0 18px; }
-.example .who { font-size: 13px; color: var(--ink-3); margin-right: -4px; }
+.example .who { font-size: 13px; color: var(--ink-2); margin-right: -4px; }
 .example .bid { font-size: 19px; padding: 6px 11px 6px 10px; }
 .example .bid .die { --w: 22px; }
 .example .arrow { color: var(--ink-3); }

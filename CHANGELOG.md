@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-22 — Caught up with the app
+
+- New captures throughout, plus the reveal, a room lobby and a section for iPhone Duo.
+- Added what was missing: Play Online (open tables), bots in empty seats, Siri, iPhone Duo; 31 languages, not 30.
+- Removed the Dynamic Type claim from the home page, support FAQ, structured data and `llms.txt`: the app uses fixed text sizes.
+- Privacy policy (effective 2026-12-22): describes open tables and this website's own Google Analytics, neither of which it mentioned.
+- Fixes: cup drawings were clipped flat on the right; "How to play" is in the nav on phones; small grey and terracotta text has more contrast.
+
 ## 2026-10-09 — Tip jar retired
 
 - The app's tip jar is gone (themes, cup skins and reaction packs are how players support the game now), so every "plus a tip jar" line is out: the home spec card, both copies of the home "Is it free?" FAQ (visible + JSON-LD), both copies of the support "Is anything paid?" FAQ, and `llms.txt`.
