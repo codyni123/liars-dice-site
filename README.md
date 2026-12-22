@@ -47,7 +47,7 @@ Every page carries the GA4 tag for the "Liar's Dice site" property (`G-HQY2RR5TW
 
 What's in place:
 
-- Keyword-bearing `<title>`, meta description, and a real `<h1>` ("Liar's Dice — a bluffing dice game for iPhone & iPad") on the landing page; the big statement below it is a styled paragraph.
+- Keyword-bearing `<title>`, meta description, and a real `<h1>` ("Liar's Dice: a bluffing dice game for iPhone & iPad") on the landing page; the big statement below it is a styled paragraph.
 - JSON-LD on every page: `Organization` + `WebSite` + `VideoGame`/`MobileApplication` + `FAQPage` on the home page, `Article` on the rules page, `BreadcrumbList` on the inner pages. The FAQ markup mirrors the visible FAQ word for word.
 - `canonical`, Open Graph and Twitter cards, `og.jpg`, `sitemap.xml` with `lastmod`, `robots.txt`, and `llms.txt` (a plain-Markdown summary for AI crawlers and answer engines).
 - Plain, crawlable HTML — nothing is rendered by JavaScript, so Googlebot, Bingbot, GPTBot, ClaudeBot and friends see the whole page.

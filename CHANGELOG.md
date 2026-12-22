@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-22 — Copy pass
+
+- Plainer, more specific lines on the home, rules and support pages; generic section labels and most em dashes are gone.
+- Rules page: the worked example called a bid with about 90% odds "a coin flip". Mochi now bids six 6s, which really is close to one (44%).
+- Corrected: the guided first game takes about three minutes, and Ruthless opponents remember bids within a round only.
+
 ## 2026-12-22 — Caught up with the app
 
 - New captures throughout, plus the reveal, a room lobby and a section for iPhone Duo.
