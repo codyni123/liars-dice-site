@@ -43,6 +43,23 @@ Every page carries the GA4 tag for the "Liar's Dice site" property (`G-HQY2RR5TW
 - **Screenshots** come from `marketing/screenshots/public/screenshots/apple/iphone/en/` in the app repo (1206×2622 captures with the 9:41 status bar), downscaled with Pillow to 750px JPEG. `duo-table.jpg` comes from `marketing/app-store-editor/public/screenshots/apple/duo-inner/landscape/en/`, at 1500px. The CSS draws the Dynamic Island, except on `roll.jpg`, whose capture already has one.
 - **Motion** is the hero round (cups lift, dice show), reveal-on-scroll and small hover moves; all of it is disabled under `prefers-reduced-motion`. The hero is a playable round against Mochi; the script is at the end of `index.html`.
 
+## Colors
+
+They come from the app's Daylight and Nightfall themes (`Theme/Palette.swift` in the app repo) and live
+at the top of `style.css`.
+
+| Site | Value | In the app |
+| --- | --- | --- |
+| `--clay` | `#c87456` | Daylight `accent` |
+| `--peach` | `#e9a283` | Daylight `accentSoft` |
+| `--ivory`, `--sand` | `#f7f3ec`, `#ead9c6` | Daylight `bg`, `tableB` |
+| `--ink`, `--pip` | `#2a241d`, `#1a1411` | Daylight `ink`, `diePip` |
+| `--night` | `#17120f` | Nightfall `bg` |
+
+`--clay-deep`, `--rust`, `--accent` and `--ink-2` are darker shades made for the site, so text stays readable.
+The yellow, pink and purple tiles match the characters. The "Liar!" button is dark, not yellow: the
+main theme has no yellow button.
+
 ## Copy
 
 - **Check every claim against the app's code**, not against older copy or the App Store listing, and describe only what the released version does. The 2026-12-22 review found four wrong claims that had been carried forward: Dynamic Type support, the language count, the tutorial's length and what Ruthless opponents remember.

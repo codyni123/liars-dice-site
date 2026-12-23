@@ -4,6 +4,7 @@
 
 - New design: terracotta table, the app's own font (San Francisco, the system stack), and the app's own characters. It no longer shares a template with the other app sites.
 - The hero is a playable round against Nori and Mochi. The first round is fixed (five 4s, and there really are five) so the headline is right before scripts run.
+- Colors now come from the app's Daylight and Nightfall themes. The table is in the README.
 
 ## 2026-12-22 — Copy pass
 
