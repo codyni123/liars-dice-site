@@ -22,7 +22,7 @@ Every page carries the GA4 tag for the "Liar's Dice site" property (`G-HQY2RR5TW
 ├── support/              # Support + FAQ (App Store "Support URL")
 ├── privacy/              # Privacy policy (App Store "Privacy Policy URL")
 ├── 404.html              # GitHub Pages custom 404 (uses absolute /liars-dice-site/ paths)
-├── style.css             # Shared styles — the app's Dawn palette, system type stack, CSS-drawn dice
+├── style.css             # Shared styles — terracotta table, the app's system font, CSS-drawn dice
 ├── favicon.svg           # Favicon (the app icon)
 ├── img/
 │   ├── appstore-badge.svg  # Apple's official badge artwork — do not restyle or redraw
@@ -38,10 +38,10 @@ Every page carries the GA4 tag for the "Liar's Dice site" property (`G-HQY2RR5TW
 
 - **Paths are relative** (`img/…`, `../style.css`) so the site works at the GitHub Pages sub-path and when served locally from any directory. The only exception is `404.html`, which GitHub serves for any missing URL and therefore uses absolute `/liars-dice-site/` paths.
 - **The email address is never visible text.** Contact buttons are `mailto:` links only.
-- **Light mode only, on purpose.** The app launches in the Dawn light palette regardless of system appearance, and the site matches it.
+- **One look, light and dark alike.** A terracotta table in the app's warm palette, whatever the system appearance.
 - **Dice are drawn in CSS** (`.die[data-v="1…6"]` with one `<i>` per pip); a 1 renders its pip in the accent because ones are wild. Never use the dice emoji.
 - **Screenshots** come from `marketing/screenshots/public/screenshots/apple/iphone/en/` in the app repo (1206×2622 captures with the 9:41 status bar), downscaled with Pillow to 750px JPEG. `duo-table.jpg` comes from `marketing/app-store-editor/public/screenshots/apple/duo-inner/landscape/en/`, at 1500px. The CSS draws the Dynamic Island, except on `roll.jpg`, whose capture already has one.
-- **Motion** is limited to reveal-on-scroll, a slow drift on the hero pieces, and the cup lift in the reveal tile; all of it is disabled under `prefers-reduced-motion`.
+- **Motion** is the hero round (cups lift, dice show), reveal-on-scroll and small hover moves; all of it is disabled under `prefers-reduced-motion`. The hero is a playable round against Mochi; the script is at the end of `index.html`.
 
 ## Copy
 
