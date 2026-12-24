@@ -6,6 +6,7 @@ Marketing, support, rules and privacy site for the [Liar's Dice](https://apps.ap
 
 - **Home:** https://codyni123.github.io/liars-dice-site/
 - **How to play:** https://codyni123.github.io/liars-dice-site/how-to-play/
+- **Odds:** https://codyni123.github.io/liars-dice-site/odds/
 - **Support:** https://codyni123.github.io/liars-dice-site/support/ (App Store Connect "Support URL")
 - **Privacy:** https://codyni123.github.io/liars-dice-site/privacy/ (App Store Connect "Privacy Policy URL")
 
@@ -19,6 +20,7 @@ Every page carries the GA4 tag for the "Liar's Dice site" property (`G-HQY2RR5TW
 .
 ├── index.html            # Landing page
 ├── how-to-play/          # The rules (mirrors the in-app How to play screen)
+├── odds/                 # Probability tables (exact binomial odds, rounded)
 ├── support/              # Support + FAQ (App Store "Support URL")
 ├── privacy/              # Privacy policy (App Store "Privacy Policy URL")
 ├── 404.html              # GitHub Pages custom 404 (uses absolute /liars-dice-site/ paths)
@@ -95,10 +97,12 @@ Two things only the account owner can do:
 IndexNow (Bing, Yandex and the engines behind ChatGPT search) is wired up: the key file `6aca7462c36e0ec0375117e6aea916be.txt` lives at the site root, so after any content change you can notify them with:
 
 ```bash
-curl -s -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d '{"host":"codyni123.github.io","key":"6aca7462c36e0ec0375117e6aea916be","keyLocation":"https://codyni123.github.io/liars-dice-site/6aca7462c36e0ec0375117e6aea916be.txt","urlList":["https://codyni123.github.io/liars-dice-site/","https://codyni123.github.io/liars-dice-site/how-to-play/","https://codyni123.github.io/liars-dice-site/support/","https://codyni123.github.io/liars-dice-site/privacy/"]}'
+curl -s -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" -d '{"host":"codyni123.github.io","key":"6aca7462c36e0ec0375117e6aea916be","keyLocation":"https://codyni123.github.io/liars-dice-site/6aca7462c36e0ec0375117e6aea916be.txt","urlList":["https://codyni123.github.io/liars-dice-site/","https://codyni123.github.io/liars-dice-site/how-to-play/","https://codyni123.github.io/liars-dice-site/odds/","https://codyni123.github.io/liars-dice-site/support/","https://codyni123.github.io/liars-dice-site/privacy/"]}'
 ```
 
-One caveat: crawlers read `robots.txt` and `llms.txt` only at the origin root (`https://codyni123.github.io/`), which is served by the separate `codyni123.github.io` repo. That root currently has no `robots.txt`, which means allow-all, so nothing blocks indexing. To point crawlers at this sitemap from the root, add a `robots.txt` to that repo with `Sitemap: https://codyni123.github.io/liars-dice-site/sitemap.xml`.
+Crawlers read `robots.txt` only at the origin root (`https://codyni123.github.io/robots.txt`), which the separate `codyni123.github.io` repo serves. It allows everything and lists this sitemap.
+
+**Status, 2026-12-23:** Search Console had crawled the home, rules and support pages but indexed none of them ("Crawled - currently not indexed"). That is a judgement about the pages and the host, not a technical block.
 
 ## Preview locally
 

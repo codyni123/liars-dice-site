@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Google tag (gtag.js), GA4 property "Liar's Dice site" -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HQY2RR5TW8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-HQY2RR5TW8');
+</script>
+<title>Liar's Dice odds: probability chart and when to call</title>
+<meta name="description" content="Liar's Dice probability tables for 5 to 25 hidden dice, with and without wild 1s, plus a quick way to work out the odds of any bid at the table.">
+<link rel="canonical" href="https://codyni123.github.io/liars-dice-site/odds/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="google-site-verification" content="oafJCFS9U90hpJDKuoxjxOjslEniVMPrDxLKtAmcN_E">
+<meta name="apple-itunes-app" content="app-id=6767948698">
+<meta name="theme-color" content="#f7f3ec">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/touch-icon.png">
+<meta property="og:title" content="Liar's Dice odds: the chart">
+<meta property="og:description" content="Liar's Dice probability tables for 5 to 25 hidden dice, with and without wild 1s, plus a quick way to work out the odds of any bid at the table.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://codyni123.github.io/liars-dice-site/odds/">
+<meta property="og:image" content="https://codyni123.github.io/liars-dice-site/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://codyni123.github.io/liars-dice-site/img/og.jpg">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Liar's Dice odds: how likely is that bid?",
+   "description": "Liar's Dice probability tables for 5 to 25 hidden dice, with and without wild 1s, plus a quick way to work out the odds of any bid at the table.",
+   "url": "https://codyni123.github.io/liars-dice-site/odds/",
+   "image": "https://codyni123.github.io/liars-dice-site/img/og.jpg",
+   "datePublished": "2026-12-23",
+   "dateModified": "2026-12-23",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "name": "Cody Ni",
+    "url": "https://codyni123.github.io/"
+   },
+   "about": {
+    "@id": "https://codyni123.github.io/liars-dice-site/#app"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What are the odds of a bid in Liar's Dice?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Count the dice you can’t see. While 1s are wild, each one matches the bid with probability 1 in 3. If 1s aren’t wild, or the bid is on 1s, it’s 1 in 6. Subtract the matching dice you hold, then ask how likely the rest is."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many of one face should I expect?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "While 1s are wild, about a third of the dice. That’s five out of fifteen, or ten out of thirty. Without wild 1s it’s about a sixth."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When should I call liar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "When the dice you can’t see have less than an even chance of covering what’s missing, calling is better than believing the bid. What the bidder has said earlier in the round can move that either way."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Liar's Dice",
+     "item": "https://codyni123.github.io/liars-dice-site/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Odds",
+     "item": "https://codyni123.github.io/liars-dice-site/odds/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="shell">
+    <a class="brand" href="../" aria-label="Liar's Dice home">
+      <span class="die mark" data-v="5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <b>Liar’s Dice</b>
+    </a>
+    <div class="links">
+      <a href="../how-to-play/">How to play</a>
+      <a href="../support/">Support</a>
+      <a class="get" href="https://apps.apple.com/app/id6767948698">Get the app</a>
+    </div>
+  </div>
+</nav>
+
+<div class="shell narrow">
+  <div class="page-head">
+    <h1>Liar’s Dice odds</h1>
+    <p class="intro">How likely is that bid? Count the dice you can’t see, then read across.</p>
+  </div>
+
+  <main class="prose">
+    <div class="note">
+      <p><strong>The short version:</strong> while 1s are wild, each hidden die matches a bid one time in three. So expect a third of the dice you can’t see to match, add the ones you’re holding, and be suspicious of anything above that.</p>
+    </div>
+
+    <h2>How to work out a bid</h2>
+    <ol class="steps">
+      <li><span class="n" aria-hidden="true">1</span><div><h3>Count your own matches</h3><p>That’s dice showing the face in the bid, plus any wild 1s.</p></div></li>
+      <li><span class="n" aria-hidden="true">2</span><div><h3>Take them off the bid</h3><p>What’s left has to come from the other cups.</p></div></li>
+      <li><span class="n" aria-hidden="true">3</span><div><h3>Count the dice you can’t see</h3><p>Everyone else’s dice, added up. With three players at full strength, that’s ten.</p></div></li>
+      <li><span class="n" aria-hidden="true">4</span><div><h3>Read the chart</h3><p>Find the row for how many you still need and the column for the hidden dice.</p></div></li>
+    </ol>
+
+    <h2>Odds with wild 1s</h2>
+    <p>The chance that at least this many hidden dice match a bid on 2s to 6s, while 1s are still wild.</p>
+    <div class="odds-wrap"><table class="odds"><thead><tr><th scope="col">At least</th><th scope="col">5 dice</th><th scope="col">10 dice</th><th scope="col">15 dice</th><th scope="col">20 dice</th><th scope="col">25 dice</th></tr></thead><tbody><tr><th scope="row">1</th><td>87%</td><td>98%</td><td>&gt;99%</td><td>&gt;99%</td><td>&gt;99%</td></tr><tr><th scope="row">2</th><td>54%</td><td>90%</td><td>98%</td><td>&gt;99%</td><td>&gt;99%</td></tr><tr><th scope="row">3</th><td>21%</td><td>70%</td><td>92%</td><td>98%</td><td>&gt;99%</td></tr><tr><th scope="row">4</th><td>5%</td><td>44%</td><td>79%</td><td>94%</td><td>99%</td></tr><tr><th scope="row">5</th><td>&lt;1%</td><td>21%</td><td>60%</td><td>85%</td><td>95%</td></tr><tr><th scope="row">6</th><td>–</td><td>8%</td><td>38%</td><td>70%</td><td>89%</td></tr><tr><th scope="row">7</th><td>–</td><td>2%</td><td>20%</td><td>52%</td><td>78%</td></tr><tr><th scope="row">8</th><td>–</td><td>&lt;1%</td><td>9%</td><td>34%</td><td>63%</td></tr><tr><th scope="row">9</th><td>–</td><td>&lt;1%</td><td>3%</td><td>19%</td><td>46%</td></tr><tr><th scope="row">10</th><td>–</td><td>&lt;1%</td><td>1%</td><td>9%</td><td>30%</td></tr></tbody></table></div>
+
+    <h2>Odds without wild 1s</h2>
+    <p>Use this one when somebody has bid 1s directly, when wild 1s are switched off, or in a palifico round.</p>
+    <div class="odds-wrap"><table class="odds"><thead><tr><th scope="col">At least</th><th scope="col">5 dice</th><th scope="col">10 dice</th><th scope="col">15 dice</th><th scope="col">20 dice</th><th scope="col">25 dice</th></tr></thead><tbody><tr><th scope="row">1</th><td>60%</td><td>84%</td><td>94%</td><td>97%</td><td>99%</td></tr><tr><th scope="row">2</th><td>20%</td><td>52%</td><td>74%</td><td>87%</td><td>94%</td></tr><tr><th scope="row">3</th><td>4%</td><td>22%</td><td>47%</td><td>67%</td><td>81%</td></tr><tr><th scope="row">4</th><td>&lt;1%</td><td>7%</td><td>23%</td><td>43%</td><td>62%</td></tr><tr><th scope="row">5</th><td>&lt;1%</td><td>2%</td><td>9%</td><td>23%</td><td>41%</td></tr><tr><th scope="row">6</th><td>–</td><td>&lt;1%</td><td>3%</td><td>10%</td><td>23%</td></tr><tr><th scope="row">7</th><td>–</td><td>&lt;1%</td><td>1%</td><td>4%</td><td>11%</td></tr><tr><th scope="row">8</th><td>–</td><td>&lt;1%</td><td>&lt;1%</td><td>1%</td><td>4%</td></tr><tr><th scope="row">9</th><td>–</td><td>&lt;1%</td><td>&lt;1%</td><td>&lt;1%</td><td>2%</td></tr><tr><th scope="row">10</th><td>–</td><td>&lt;1%</td><td>&lt;1%</td><td>&lt;1%</td><td>&lt;1%</td></tr></tbody></table></div>
+    <p>Both charts are exact binomial odds for fair dice, rounded to the nearest percent. They don’t know what anyone has bid, and you do.</p>
+
+    <h2>An example</h2>
+    <p>Three players, fifteen dice. Mochi bids six 6s. You hold one 6 and one wild 1, so four more have to be hiding among ten dice. Row 4, column 10: <strong>44%</strong>. A little worse than a coin flip, so calling liar is the better side of it.</p>
+
+    <h2>When the chart is wrong</h2>
+    <ul>
+      <li><strong>Bids carry information.</strong> Somebody who opens on 5s and keeps raising 5s probably has some.</li>
+      <li><strong>Raising is an option too.</strong> If the bid is likely but the next one up isn’t, you’re the one about to be called.</li>
+      <li><strong>The table shrinks.</strong> Six 4s is ordinary with thirty dice in play and nearly impossible with ten. Recount after every round.</li>
+    </ul>
+
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>What are the odds of a bid in Liar’s Dice?</summary><p>Count the dice you can’t see. While 1s are wild, each one matches the bid with probability 1 in 3. If 1s aren’t wild, or the bid is on 1s, it’s 1 in 6. Subtract the matching dice you hold, then ask how likely the rest is.</p></details>
+      <details><summary>How many of one face should I expect?</summary><p>While 1s are wild, about a third of the dice. That’s five out of fifteen, or ten out of thirty. Without wild 1s it’s about a sixth.</p></details>
+      <details><summary>When should I call liar?</summary><p>When the dice you can’t see have less than an even chance of covering what’s missing, calling is better than believing the bid. What the bidder has said earlier in the round can move that either way.</p></details>
+    </div>
+
+    <div class="note" style="margin-top:36px">
+      <p><strong>Practise on somebody who won’t mind.</strong> The Liar’s Dice app is free, with AI opponents at three difficulties. New to the game? <a href="../how-to-play/">Read the rules</a> first.</p>
+      <p style="margin-top:14px"><a class="appstore" href="https://apps.apple.com/app/id6767948698" aria-label="Download Liar's Dice on the App Store"><img src="../img/appstore-badge.svg" alt="Download on the App Store" width="168" height="56"></a></p>
+    </div>
+  </main>
+</div>
+
+<footer>
+  <div class="shell">
+    <a class="brand" href="../" aria-label="Liar's Dice home"><span class="die mark" data-v="5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>Liar’s Dice</b></a>
+    <nav aria-label="Footer"><a href="../how-to-play/">How to play</a><a href="../odds/">Odds</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a><a href="https://apps.apple.com/app/id6767948698">App Store</a><a href="https://codyni123.github.io/">Made by Cody Ni</a></nav>
+    <p class="copy">© 2026 Liar’s Dice</p>
+  </div>
+</footer>
+
+</body>
+</html>

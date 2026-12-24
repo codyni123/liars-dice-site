@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-23 — Search pass
+
+- New `/odds/` page: exact odds for 5 to 25 hidden dice, with and without wild 1s, and how to use them.
+- Titles say what the pages are: "Liar's Dice app…" on the home page, "Liar's Dice rules…" on the rules page (its h1 too).
+- Footers link to the odds page and to the developer's site.
+
 ## 2026-12-22 — A look of its own
 
 - New design: terracotta table, the app's own font (San Francisco, the system stack), and the app's own characters. It no longer shares a template with the other app sites.
